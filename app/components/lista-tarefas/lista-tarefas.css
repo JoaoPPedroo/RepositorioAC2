@@ -1,0 +1,204 @@
+.container {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 2.5rem;
+
+  background-color: #ffffff;
+  color: #333;
+
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+
+  font-family: "Inter", "Segoe UI", Roboto, sans-serif;
+}
+
+h2 {
+  text-align: center;
+  color: #222;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  margin-bottom: 1.5rem;
+}
+
+.contadores {
+  display: flex;
+  justify-content: space-around;
+  background: #f8f9fa;
+  color: #333;
+
+  padding: 1rem;
+  margin: 1.5rem 0;
+  font-weight: 600;
+
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+
+.contadores span {
+  font-size: 1rem;
+}
+
+.contadores .pendentes {
+  color: #f0ad4e;
+}
+
+.contadores .concluidas {
+  color: #28a745;
+}
+
+.link-navegacao {
+  text-align: center;
+  margin: 1.5rem 0;
+}
+
+.link-navegacao a {
+  background: #007bff;
+  color: #fff;
+  padding: 0.7rem 1.4rem;
+  border: none;
+  border-radius: 6px;
+
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1rem;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.link-navegacao a:hover {
+  background: #0069d9;
+}
+
+.link-navegacao a:active {
+  transform: scale(0.98);
+}
+
+hr {
+  border: 0;
+  border-top: 1px solid #ddd;
+}
+
+.lista {
+  list-style-type: none;
+  padding: 0;
+  margin-top: 1.5rem;
+}
+
+.lista li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.25rem;
+  margin-bottom: 0.75rem;
+
+  background: #f9f9f9;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+
+  transition: background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.lista li:hover {
+  background: #f0f4ff;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.info-tarefa {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  margin-right: 1rem;
+}
+
+.info-tarefa .descricao {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #333;
+}
+
+.info-tarefa .prazo {
+  font-size: 0.9rem;
+  color: #777;
+  margin-top: 0.25rem;
+}
+
+.item-concluido {
+  opacity: 0.8;
+  background: #e6f4ea;
+  border-color: #c3e6cb;
+}
+
+.item-concluido .descricao {
+  text-decoration: underline;
+  text-decoration-color: #28a745;
+  text-decoration-thickness: 2px;
+  color: #28a745;
+}
+
+.item-concluido .prazo {
+  text-decoration: line-through;
+  color: #888;
+}
+
+.acoes {
+  white-space: nowrap;
+}
+
+.acoes button {
+  padding: 0.6rem 0.9rem;
+  border: none;
+  border-radius: 6px;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  margin-left: 0.5rem;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+  min-width: 90px;
+}
+
+.acoes button:active {
+  transform: scale(0.97);
+}
+
+.btn-concluir {
+  background-color: #28a745;
+}
+
+.btn-concluir:hover {
+  background-color: #218838;
+}
+
+.btn-remover {
+  background-color: #dc3545;
+}
+
+.btn-remover:hover {
+  background-color: #c82333;
+}
+
+.lista-vazia {
+  text-align: center;
+  margin-top: 2rem;
+  padding: 2.5rem;
+
+  background: #f8f9fa;
+  border: 2px dashed #ccc;
+  border-radius: 8px;
+}
+
+.lista-vazia p {
+  font-size: 1.1rem;
+  color: #555;
+  margin: 0.5rem 0;
+  font-weight: 500;
+}
+
+.lista-vazia a {
+  color: #007bff;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.lista-vazia a:hover {
+  text-decoration: underline;
+}
